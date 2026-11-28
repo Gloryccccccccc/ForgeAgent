@@ -1,4 +1,22 @@
-# Arbor
+# ForgeAgent
+
+面向本地代码仓库的 Code Agent，后续方向是可验证的代码修改、受控工具执行和中断后的结果核对。
+
+## 项目接续说明
+
+2026-11-28 起，本仓库由 Arbor 接续为 ForgeAgent，复用原 GitHub 仓库和飞书文档入口，保留提交历史与原实现。
+
+**当前代码仍是 Arbor 0.2.0 的历史实现，Python 包和 CLI 名称仍为 `arbor`。ForgeAgent 的新方案尚未落地，不能把旧项目的验证记录视为新方案已实现。** 后续将在保留历史的基础上明确复用范围、逐步开发和验收。
+
+- [GitHub 仓库](https://github.com/Gloryccccccccc/ForgeAgent)
+- [飞书项目入口](https://my.feishu.cn/wiki/UICjwslm2iPSoQkHsspcuTLvn4f)
+- [资源索引与接续边界](PROJECT_LINKS.md)
+
+飞书链接沿用原节点，目前内容仍以 Arbor 历史资料为主。项目改名与说明同步的实际状态见资源索引；链接存在不代表在线文档已完成更新。
+
+---
+
+## Arbor 历史实现说明
 
 A lightweight, extensible runtime for coding agents.
 
